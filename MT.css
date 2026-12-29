@@ -1,0 +1,43 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+h2 {
+    background-color:   #a52a2a70;
+    padding: 15px;
+}
+
+.books {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.book {
+    background-color:   beige;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 4px   beige
+    ;
+}
+
+@media (max-width: 992px) {
+    .books {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    h2 {
+        background-color:   red
+
+        ;
+    }
+}
+
+@media (max-width: 600px) {
+    .books {
+        grid-template-columns: 1fr;
+    }
+    h2 {
+        background-color:  red
+    }
+}
